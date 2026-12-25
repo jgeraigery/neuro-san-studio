@@ -7,7 +7,7 @@
 arize-phoenix==20.3.0
 arize-phoenix-otel==0.17.3
 openinference-instrumentation-anthropic==1.0.3
-openinference-instrumentation-langchain==0.1.64
+openinference-instrumentation-langchain==0.1.94
 openinference-instrumentation-litellm==0.1.32
 openinference-instrumentation-mcp==2.0.1
 openinference-instrumentation-openai==0.1.47
