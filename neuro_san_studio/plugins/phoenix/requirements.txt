@@ -10,4 +10,4 @@ openinference-instrumentation-anthropic==1.0.3
 openinference-instrumentation-langchain==0.1.64
 openinference-instrumentation-litellm==0.1.32
 openinference-instrumentation-mcp==2.0.1
-openinference-instrumentation-openai==0.1.47
+openinference-instrumentation-openai==0.1.81
